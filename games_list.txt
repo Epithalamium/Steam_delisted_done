@@ -375,6 +375,7 @@
 33549	Dawn of Magic 2
 33740	John Deere: Drive Green
 33750	Prison Tycoon 4: Supermax
+33900	Arma 2
 34000	Football Manager 2010
 34020	Football Manager 2010 Korean
 34180	Vancouver 2010: The Official Video Game of the Olympic Winter Games
@@ -401,7 +402,7 @@
 36150	Westward Collection
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania
+36180	Cake Mania Collection
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
@@ -1524,7 +1525,6 @@
 356130	Heroes of Scene
 356200	Keen Dreams
 356370	Soccer Manager 2015
-356640	Metro Conflict
 357010	The Collider 2
 357480	Frozen Free Fall: Snowball Fight
 357700	Rogue Continuum
@@ -7448,7 +7448,7 @@
 1807970	金庸群侠传3D重制版
 1808310	Together My Headers
 1808460	Perfect Date
-1808750	Beware Tomorrow
+1808750	Beware The Bully Redux: Canceled
 1808840	Gods of Hellas VR
 1809110	Whisper Out Of Time
 1809380	Station-Z
@@ -8627,6 +8627,7 @@
 2263210	Multiverse Crush
 2263350	T17
 2264130	Machine Match
+2264310	Christmas Night
 2264540	Minions of Steel
 2264700	Infinite Mirror
 2265200	Alien Invasion: RPG Idle Space
@@ -11602,6 +11603,7 @@
 4550580	Achivement Hunter
 4550960	Punchslingers
 4552500	Dungeon Settlers: Prologue
+4554710	Portal of Nightmares
 4559320	Five Nights at Carson's
 4561160	Devil's Level : The Checkpoint
 4565190	Arcane Arena Survivors
@@ -11743,6 +11745,7 @@
 5129690	Blova
 5132930	The Cauldron Eats First
 5140160	Starflare Dominion
+5150340	Curse Appraiser
 5150620	Scan N Go: Store Simulator
 5159880	the chair across the table stayed empty
 5166980	Wonderboy in Monster Land
