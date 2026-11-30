@@ -91,7 +91,7 @@
 8230	Sam & Max 104: Abe Lincoln Must Die!
 8240	Sam & Max 105: Reality 2.0
 8250	Sam & Max 106: Bright Side of the Moon
-8260	Sam & Max 201: Ice Station Santa
+8260	Sam & Max: Season Two
 8270	Sam & Max 202: Moai Better Blues
 8280	Sam & Max 203: Night of the Raving Dead
 8290	Sam & Max 204: Chariots of the Dogs
@@ -260,7 +260,7 @@
 21660	Street Fighter IV
 21730	CSI: Hard Evidence
 21750	CSI: NY - The Game
-21760	World In Conflict
+21760	World in Conflict
 21900	Tom Clancy's H.A.W.X.
 21910	World in Conflict: Soviet Assault
 21920	Wheelman
@@ -394,20 +394,20 @@
 35500	Cities XL - Limited Edition
 35510	Cities XL
 35900	Nullbreaker
-36100	Tradewinds Classics
+36100	Tradewinds Classic
 36110	Tradewinds 2
 36120	Tradewinds Legends
-36130	Tradewinds Caravans + Odyssey Pack
+36130	Tradewinds Caravans
 36140	Tradewinds Odyssey
-36150	Westward Collection
+36150	Westward
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania Collection
+36180	Cake Mania
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
 36240	Kuros
-36270	Super Granny Collection
+36270	Granny in Paradise
 36280	Super Granny 3
 36290	Super Granny 4
 36300	Cake Mania Main Street
@@ -989,7 +989,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See Game
+248270	Songs2See
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -7149,6 +7149,7 @@
 1696250	Purvis Beer VR
 1697090	热血屠龙
 1697140	Lucky Player
+1697310	Demon Sighting
 1697400	House of Sin
 1697760	DC League of Super-Pets: The Adventures of Krypto and Ace
 1697990	逆剑2
@@ -7450,6 +7451,7 @@
 1808460	Perfect Date
 1808750	Beware The Bully Redux: Canceled
 1808840	Gods of Hellas VR
+1808880	the Dead Internet Theory
 1809110	Whisper Out Of Time
 1809380	Station-Z
 1809650	Mago: The Villain's Burger
@@ -7626,10 +7628,12 @@
 1867840	西游战棋
 1868730	Gettysburg: Fields of Valor
 1869220	DYMENSION Prologue:Scary Horror Survival Shooter
+1869990	Survivor Day
 1870270	Mirror three
 1871280	Plane boy
 1871410	Qrabbles
 1871440	Hexane
+1871450	Missile Input
 1871570	Robozarro 2: Operation Atlantic
 1871850	Wake of Ragnarok
 1871930	Nice Girl Like Me
@@ -10050,6 +10054,7 @@
 2951130	Everyone's MOZOO
 2951210	Monsters of Moldred
 2951460	Ding Dong Dang
+2951630	Total War: PHARAOH DYNASTIES
 2952020	Shoot To Pleasure
 2952060	Cute Puzzle - V-Girl Violet
 2952710	与芙兰朵露一起游乐园吧
@@ -10243,6 +10248,7 @@
 3058830	PARADISE CLEANING - ヴァリアントヴァース -
 3059050	High Impact
 3059710	Project HEX
+3060060	Titanium Nephilim
 3060310	SPACE INVADERS: Deck Commander
 3061460	Strong Fortress
 3061520	GreenGuardiansVR
@@ -10914,6 +10920,7 @@
 3539030	Melodraw
 3541280	Isekai Mom Stories
 3542000	Floating Life
+3543170	Animal Match
 3543640	Mortal Cultivation Biography
 3545220	SILO
 3546320	Interactive Sex - King Princess Incest
@@ -11322,6 +11329,7 @@
 4047580	Diamond Treasure
 4047810	FedChairSim
 4048260	Star College - Episode I
+4049990	Logistics Simulator: America
 4051760	Sea of Mirrors
 4054130	Squid Arrives II:Make Squid Great Again
 4055740	Icebound Secrets: The Frostwood Bane
@@ -11385,6 +11393,7 @@
 4165590	Stormblades Remastered
 4165840	Dark Night Endless Tales : Bitter Forest
 4167120	NextWorld2
+4170390	Goal Gang
 4172050	Wavecremental
 4173050	Beltix
 4175430	The Red Window
@@ -11402,6 +11411,7 @@
 4188790	Tideborne
 4191340	ZEROLIMIT
 4192880	Football Tactics Field
+4193680	Plug Priority
 4197600	Blossaria
 4198900	都市传奇之人在江湖当大佬
 4199360	Scam Center Simulator: Prologue
@@ -11624,6 +11634,7 @@
 4618430	Runeveil: Idle PvP
 4629890	SHOWHAND
 4632630	Hansi auf Sylt
+4636500	Growth Function
 4639000	ValveTestApp4639000
 4640080	Walled City of Living Will
 4641980	Blood Mage
@@ -11634,6 +11645,7 @@
 4657750	Hardhats : Some Survival Required
 4658670	Re:Bloom 花精霊のぽかぽか温泉郷
 4659290	Let Me Free!
+4659620	Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil
 4659860	Restroom Business Simulator
 4660290	100 Hidden ASCII Cats: Colors
 4668790	欲都戰姬
@@ -11748,6 +11760,7 @@
 5150340	Curse Appraiser
 5150620	Scan N Go: Store Simulator
 5159880	the chair across the table stayed empty
+5162870	Kibo to Yume
 5166980	Wonderboy in Monster Land
 5168940	Seven Nights of the Black Tide
 5176270	Roadside Odyssey
@@ -11766,6 +11779,7 @@
 5333180	Dead Ball Specialist
 5351530	Mouthpiece Boxing Manager
 5353070	YOUR GIRLFRIEND IS LIVE 📹‼️
+5359800	Impostor Orchestra
 5361750	Any Woman Gets SEX!
 5370600	ACE COMBAT ZERO: THE BELKAN WAR
 5371410	Dead Reckoning
@@ -11779,7 +11793,6 @@
 5459820	BlackOut!
 5462490	Storage Flipper
 5477290	The Last Brothel Bunker
-5477930	Boris & the Second Sun
 5481110	Gold Miner Online: Claw Chaos
 5492210	French Protest Simulator
 5497420	The Dictatories
