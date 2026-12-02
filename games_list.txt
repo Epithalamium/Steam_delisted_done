@@ -72,7 +72,6 @@
 7740	NBA 2K9
 7780	MLB® Front Office Manager
 7810	Top Spin 2
-7830	Men of War
 7850	Cryostasis
 7870	1701 A.D.: Gold Edition
 7880	1701 A.D.: Sunken Dragon
@@ -91,7 +90,7 @@
 8230	Sam & Max 104: Abe Lincoln Must Die!
 8240	Sam & Max 105: Reality 2.0
 8250	Sam & Max 106: Bright Side of the Moon
-8260	Sam & Max: Season Two
+8260	Sam & Max 201: Ice Station Santa
 8270	Sam & Max 202: Moai Better Blues
 8280	Sam & Max 203: Night of the Raving Dead
 8290	Sam & Max 204: Chariots of the Dogs
@@ -151,7 +150,6 @@
 11360	Chains
 11420	Clive Barker's Jericho
 11440	DiRT
-11480	Soldiers: Heroes of World War II - Enhanced Edition
 11500	ToCA Race Driver 3
 11510	Prisoner of War
 11520	Brian Lara International Cricket 2007
@@ -394,20 +392,20 @@
 35500	Cities XL - Limited Edition
 35510	Cities XL
 35900	Nullbreaker
-36100	Tradewinds Classic
+36100	Tradewinds Classics
 36110	Tradewinds 2
 36120	Tradewinds Legends
-36130	Tradewinds Caravans
+36130	Tradewinds Caravans + Odyssey Pack
 36140	Tradewinds Odyssey
-36150	Westward
+36150	Westward Collection
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania
+36180	Cake Mania Collection
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
 36240	Kuros
-36270	Granny in Paradise
+36270	Super Granny Collection
 36280	Super Granny 3
 36290	Super Granny 4
 36300	Cake Mania Main Street
@@ -468,6 +466,7 @@
 42640	Blur
 42650	Transformers: War for Cybertron
 42660	Shrek Forever After
+42690	Call of Duty®: Modern Warfare® 3 (2011) - Multiplayer
 42730	James Bond: Blood Stone
 42830	Achtung Panzer - Kharkov 1943
 42870	Rise of Prussia
@@ -989,7 +988,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See
+248270	Songs2See Game
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -1166,7 +1165,6 @@
 287860	8-Bit Commando
 288290	Super Game Jam
 288800	Infected: The Twin Vaccine
-289300	Faces of War
 289910	Ropeway Simulator 2014
 290410	Falling Skies: The Game
 290630	Eden River HD - A Virtual Reality Relaxation Experience
@@ -3810,6 +3808,7 @@
 865250	Phase Shift
 865780	parallel pixel
 865810	Waifu Fight Dango Style
+866020	Growtopia
 866170	Deep Space Banana
 866260	EreaDrone 2018
 866280	Emergency Robot Simulator
@@ -6847,6 +6846,7 @@
 1597350	Godlike
 1598350	Antonball Deluxe Lite
 1598410	Riding Shotgun
+1598590	此刻探索中
 1598840	Northern Blades
 1598920	Farmer Life Simulator
 1599590	Traveler
@@ -7304,6 +7304,7 @@
 1753290	疯狂赛车
 1753320	DJMAX RESPECT V TEST
 1753390	Not Tonight 2 Beta
+1753730	The 8 Sins: New Hell Order
 1754040	Procedural Soccer
 1754050	Big Cat from Hell
 1754460	QUESTER
@@ -7365,6 +7366,7 @@
 1777670	Medieval Trader Simulator
 1777760	Soccer Manager 2022
 1777930	School Trip
+1778140	Ghost Network : Dark Hacker
 1778320	Harem of Nurses
 1778780	PhyTetris-Physics Tetris
 1778960	Mystery of Fortune 2 Refine
@@ -7911,6 +7913,7 @@
 1970180	MONSTOPIA : Chronicle Of Jade's
 1970320	Elden Gunfire : Team Force 2
 1970370	Samurai Qrsento
+1970400	Master of War: Rule of Power
 1970670	Conditus
 1970720	SCP: Intrusion
 1970910	Escape Jump
@@ -8479,6 +8482,7 @@
 2208470	Meadow Assault
 2208590	Soccer Story Beta
 2208670	Code Red - Unused
+2208680	Senorita El Chupacabra
 2208840	Amazing Space
 2208870	Wrestling Manager 2023
 2209010	SAIVO
@@ -8846,6 +8850,7 @@
 2353450	少女战场
 2353490	至尊龙图
 2353860	Umbra
+2354760	No Friends
 2354780	Together Tree: Romance 911
 2354800	none
 2355110	Dignacia
@@ -9490,6 +9495,7 @@
 2648290	Supreme Ruler The Great War Remastered
 2649100	Cuckold Princess -  Special Mini ADV Game -
 2649210	姬雀無雙
+2649380	Only Up Samarkand
 2650210	Resurrect
 2650390	Jumping Flash 4: Return of Robbit | Playable Concept Pitch
 2650550	Immortals Revenge
@@ -9797,6 +9803,7 @@
 2814190	Choo-Choose
 2814230	Halls of Greed
 2814700	Flaky Love
+2814920	Blood Banner
 2815050	我的同居女神竟是小姨子！
 2815120	E-Startup 2 : Business Tycoon Prologue
 2815380	Galactic Adventures
@@ -10054,7 +10061,6 @@
 2951130	Everyone's MOZOO
 2951210	Monsters of Moldred
 2951460	Ding Dong Dang
-2951630	Total War: PHARAOH DYNASTIES
 2952020	Shoot To Pleasure
 2952060	Cute Puzzle - V-Girl Violet
 2952710	与芙兰朵露一起游乐园吧
@@ -10820,6 +10826,7 @@
 3463490	Frosty Enterprise: Prologue
 3464600	Checkmate Madness
 3464920	Flesh and Fury
+3465390	Only Up ！！！The King of Spring Stilts
 3465400	Homaysa: Free To Play
 3465510	ULYANA'S SHIFT
 3468510	Ball Torment
@@ -11088,6 +11095,7 @@
 3696140	DYSON ERA IDLE
 3697770	Kleptomaniacs
 3698510	Kick and Hide
+3698670	My name is...
 3705110	决战万界山
 3707580	Interactive Sex - Incest Daughters - Episode 2
 3707590	Sex Adventures - Incest Family - Episode 9
@@ -11250,6 +11258,7 @@
 3924660	The Joy of Mining
 3926280	傲世血魔
 3928060	Robinsons Simulations World
+3928850	Sweet Madeline
 3928870	Great Escape
 3928940	Dancer
 3929810	The Queen Soul
@@ -11331,6 +11340,7 @@
 4048260	Star College - Episode I
 4049990	Logistics Simulator: America
 4051760	Sea of Mirrors
+4052980	Aion - Part 1 : Return to Palace
 4054130	Squid Arrives II:Make Squid Great Again
 4055740	Icebound Secrets: The Frostwood Bane
 4060520	Don't Look!
@@ -11429,6 +11439,7 @@
 4217080	EvilTrap: Prologue
 4220020	梁山传奇
 4220440	Space Aces
+4222620	Beneath the Empty Sky
 4226400	冰雪传奇
 4227620	Eternal Collector
 4228420	King's Hand
@@ -11645,7 +11656,6 @@
 4657750	Hardhats : Some Survival Required
 4658670	Re:Bloom 花精霊のぽかぽか温泉郷
 4659290	Let Me Free!
-4659620	Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil
 4659860	Restroom Business Simulator
 4660290	100 Hidden ASCII Cats: Colors
 4668790	欲都戰姬
@@ -11683,6 +11693,7 @@
 4753420	Celestia
 4757840	战法道传奇
 4767380	隐秘之潮
+4769770	ChronoRewind: The Great Ritual
 4779460	Shoot Together
 4779520	Moe Mekuri Beauty and the Beast
 4779800	Unredeemable
@@ -11707,6 +11718,7 @@
 4853380	GoblinGate
 4865580	The Mandate
 4873080	Nubo – Your Screen Friend
+4877420	Rec Room: A New Semester
 4882040	My City
 4884890	Paint Gal Adventures
 4893120	Pogo Frogo
@@ -11732,10 +11744,12 @@
 4983500	Lo-Fi with Ruka
 4983570	Death Paradise
 4986720	Broken Front
+4988410	Chasing Dream
 4991340	Might & Poison Mushroom
 4996170	Magic Fusion
 5001500	PayBack!?Touchinv!?Acrowded train!!Mizuki ichinomiya Edition
 5002180	Goddess Story
+5022350	CURB SERVICE
 5023720	Floorball League 2010 Remaster
 5024260	Gorgeous Legion
 5030670	Warehouse: Catastrophe
@@ -11751,6 +11765,7 @@
 5089190	Price War
 5091600	Wild Legacy
 5105990	Hentai Clicker: Mika is streaming
+5109930	Quantum Chess960
 5111110	Night Drive - Anomaly
 5123540	The Producer
 5125700	Seven Sins Poker
@@ -11776,11 +11791,13 @@
 5321400	A Game About Needle In A Haystack
 5323760	Verity's Revenge
 5326810	Beat The Cow
+5331560	Dice Beneath
 5333180	Dead Ball Specialist
 5351530	Mouthpiece Boxing Manager
 5353070	YOUR GIRLFRIEND IS LIVE 📹‼️
 5359800	Impostor Orchestra
 5361750	Any Woman Gets SEX!
+5364560	Request Stop
 5370600	ACE COMBAT ZERO: THE BELKAN WAR
 5371410	Dead Reckoning
 5371940	One Must Fall 2097
@@ -11796,3 +11813,4 @@
 5481110	Gold Miner Online: Claw Chaos
 5492210	French Protest Simulator
 5497420	The Dictatories
+5561860	Relic Ascendant
