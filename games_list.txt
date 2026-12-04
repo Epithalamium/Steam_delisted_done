@@ -988,7 +988,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See
+248270	Songs2See Game
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -10495,7 +10495,7 @@
 3195450	Crony Corp
 3195970	HELLGUARD
 3196420	cancelled
-3196690	My little flying shop
+3196690	SkyFolk
 3197860	Infinite Idle: Online Clicker RPG
 3198980	De:Lithe Last Memories
 3202980	Z Diaries
@@ -10555,14 +10555,14 @@
 3247830	Margaret’s sin
 3247950	Guns And Spookies
 3250310	Watermelon
-3250370	卡丹历险记
+3250370	蠢萌蠢萌的小蛙
 3250450	Store Empire
 3251220	Magical Girl Guardians
 3253170	A Paranormal Story
 3254780	Rainerles Abenteuer
 3255140	CORPOREAL
 3255950	Whispers of the Past
-3255960	Hammet P.I.
+3255960	Build!!!
 3256070	Hat Helpers
 3256290	Honey Trap
 3258090	FantasyHearts
