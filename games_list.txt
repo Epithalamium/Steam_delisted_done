@@ -988,7 +988,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See Game
+248270	Songs2See
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -10561,7 +10561,7 @@
 3253170	A Paranormal Story
 3254780	Rainerles Abenteuer
 3255140	CORPOREAL
-3255950	Whispers of the Past
+3255950	Escape Protocol
 3255960	Build!!!
 3256070	Hat Helpers
 3256290	Honey Trap
