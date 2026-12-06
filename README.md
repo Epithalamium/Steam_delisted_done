@@ -2,7 +2,7 @@
 
 Automatically tracks apps listed on [steam-tracker.com/apps/delisted](https://steam-tracker.com/apps/delisted).
 
-Updated every 2 days via GitHub Actions. Last updated: **2026-12-05 15:43 UTC**
+Updated every 2 days via GitHub Actions. Last updated: **2026-12-06 15:45 UTC**
 
 **Filters applied:** All default item types
 

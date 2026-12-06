@@ -258,7 +258,7 @@
 21660	Street Fighter IV
 21730	CSI: Hard Evidence
 21750	CSI: NY - The Game
-21760	World In Conflict
+21760	World in Conflict
 21900	Tom Clancy's H.A.W.X.
 21910	World in Conflict: Soviet Assault
 21920	Wheelman
@@ -392,20 +392,20 @@
 35500	Cities XL - Limited Edition
 35510	Cities XL
 35900	Nullbreaker
-36100	Tradewinds Classics
+36100	Tradewinds Classic
 36110	Tradewinds 2
 36120	Tradewinds Legends
-36130	Tradewinds Caravans + Odyssey Pack
+36130	Tradewinds Caravans
 36140	Tradewinds Odyssey
-36150	Westward Collection
+36150	Westward
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania Collection
+36180	Cake Mania
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
 36240	Kuros
-36270	Super Granny Collection
+36270	Granny in Paradise
 36280	Super Granny 3
 36290	Super Granny 4
 36300	Cake Mania Main Street
@@ -10355,7 +10355,7 @@
 3110330	Floor 9: Beginning
 3111040	Scary Bingo
 3111470	Im UFO
-3112330	Yamauba
+3112330	Noname
 3112680	Terrors Of North - Finnish Cabin
 3112700	초요소녀 리리나(Choyo Girl Lilina)
 3113830	Emergency Cleanup Co. - Prologue
@@ -10573,7 +10573,7 @@
 3260900	Sex Adventures - Naughty Sisters - Episode 1
 3262640	Urban Lemons
 3263390	KAMALA TALE
-3264460	Spooky Time
+3264460	Battle Bots
 3264490	Pastopia
 3266970	Orange Soul Brother
 3268430	Warriors
