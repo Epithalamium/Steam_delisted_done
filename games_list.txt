@@ -258,7 +258,7 @@
 21660	Street Fighter IV
 21730	CSI: Hard Evidence
 21750	CSI: NY - The Game
-21760	World in Conflict
+21760	World In Conflict
 21900	Tom Clancy's H.A.W.X.
 21910	World in Conflict: Soviet Assault
 21920	Wheelman
@@ -392,20 +392,20 @@
 35500	Cities XL - Limited Edition
 35510	Cities XL
 35900	Nullbreaker
-36100	Tradewinds Classic
+36100	Tradewinds Classics
 36110	Tradewinds 2
 36120	Tradewinds Legends
-36130	Tradewinds Caravans
+36130	Tradewinds Caravans + Odyssey Pack
 36140	Tradewinds Odyssey
-36150	Westward
+36150	Westward Collection
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania
+36180	Cake Mania Collection
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
 36240	Kuros
-36270	Granny in Paradise
+36270	Super Granny Collection
 36280	Super Granny 3
 36290	Super Granny 4
 36300	Cake Mania Main Street
@@ -466,7 +466,6 @@
 42640	Blur
 42650	Transformers: War for Cybertron
 42660	Shrek Forever After
-42690	Call of Duty®: Modern Warfare® 3 (2011) - Multiplayer
 42730	James Bond: Blood Stone
 42830	Achtung Panzer - Kharkov 1943
 42870	Rise of Prussia
@@ -4262,6 +4261,7 @@
 952440	OVERKILL's The Walking Dead - BETA
 952600	Fireflies
 952930	ArmZ VR
+953120	A.D.K.
 953250	War Machines
 953300	ART SQOOL
 953370	ZED
@@ -6204,6 +6204,7 @@
 1410050	Angry Rock
 1410110	RENEGADE
 1411150	Turret Defense: Bug Invasion
+1411410	Paddle Combat
 1411470	Jade Simulator: A Lunar Cycle
 1411600	Treasured
 1411950	Other World RPG
@@ -7063,7 +7064,6 @@
 1672440	ヘブンズブレイザーオンライン
 1672560	Dark Cravings
 1672660	明教风云之九阴九阳
-1673320	Survivor
 1673340	VR Skirmish on Solar System Planets: Shooting Battle
 1673450	Geisterland
 1673680	Life in Woodchester
@@ -7350,6 +7350,7 @@
 1768430	Cyberbugs
 1768620	三国群英传
 1769260	Unity Testing Grounds
+1769310	Mmo Game Maker
 1769930	Warcos
 1770080	Superfuse
 1771000	Cry Baby
@@ -10095,6 +10096,7 @@
 2964070	Escape Peng
 2964220	Whispering Age
 2966900	Keep Runnin
+2967210	Wild Harmony
 2967390	职场浮生记：入职
 2967470	Femdom Game World: Aunt
 2967480	Slutty Mommy
