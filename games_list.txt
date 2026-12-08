@@ -258,7 +258,7 @@
 21660	Street Fighter IV
 21730	CSI: Hard Evidence
 21750	CSI: NY - The Game
-21760	World In Conflict
+21760	World in Conflict
 21900	Tom Clancy's H.A.W.X.
 21910	World in Conflict: Soviet Assault
 21920	Wheelman
@@ -987,7 +987,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See
+248270	Songs2See Game
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -2380,7 +2380,6 @@
 542360	Where's the Fck*ng Light - VR
 542530	封神英杰传
 543280	VR Laser Harp
-543360	Relaxation balls
 543960	Rugby Challenge 4
 544190	Book Series - Alice in Wonderland
 544270	The Bellows
@@ -2534,7 +2533,6 @@
 581930	Desert Storm
 581960	Outlands Safehouse
 583740	AVATARIKA
-583750	Akata's Adventure
 585080	Hunting Simulator
 585290	Lifeline
 585340	SYMMETRY alpha
@@ -3143,6 +3141,7 @@
 727040	Alucinod
 727090	Village of Adventurers 2
 727430	Starcaster
+727790	DEAD TARGET VR: Zombie Intensified
 727930	Robo Revenge Squad
 728070	Shark Week: Operation Apex
 728100	DECEIVER
@@ -3179,6 +3178,7 @@
 735660	Steamcraft
 735700	How To Meat People
 735850	Trailer Park Boys: Greasy Money
+736230	Salt Thrust
 736400	Soundscape Classic
 736540	Spiki Game Box
 737010	Warhammer: Vermintide 2 Closed Test
@@ -3925,6 +3925,7 @@
 885090	Digital Siege
 885100	Intelligence Trader
 885110	Imperialism: Fate of India
+885160	BOTSU
 885170	My Russian Trip
 885180	Boobserman
 885340	Hentai Puzzle 2
@@ -7391,6 +7392,7 @@
 1785970	RoboVanRush
 1786070	Edge of War
 1786120	Dreamland: Village Life
+1787000	The Medieval Psychologist
 1787240	Neon Dragons
 1787380	小宝当皇帝
 1787550	YonDelver
@@ -7732,6 +7734,7 @@
 1900390	Fish Cymophis
 1900400	Mixed Feelings: While You Were Away
 1900500	Gowang: Clash On Demonhead
+1900630	SHADOWS IN THE DARK
 1900710	Re;Game
 1901350	武动苍穹
 1901690	Gardenia VR
@@ -7788,6 +7791,7 @@
 1919590	NBA 2K23
 1919760	Maid Blade (Tsurugi)
 1920720	mtion worlds
+1921040	Wizard of Hunting Life
 1921080	Galaxy Splitter
 1922480	Avanzar
 1923820	Meowtopia: Expedition
@@ -8479,6 +8483,7 @@
 2207170	The Outsider TD
 2207310	Project 0
 2207480	HELLCARD: Prologue
+2208140	BattleZ
 2208160	Cursed
 2208470	Meadow Assault
 2208590	Soccer Story Beta
@@ -9133,6 +9138,7 @@
 2464140	VillageRhapsody-PureVersion
 2464320	BallX
 2464400	The Wagadu Chronicles
+2465100	Transmuters
 2468330	Enigma Playground
 2468730	Dungeon Stalkers
 2468830	How !?
@@ -9200,7 +9206,6 @@
 2491260	Space Cowboys
 2493030	Timo Boll Beats Table Tennis
 2494280	The golden girl Cloud top board
-2495050	Merge Adventure: Magic Dragons
 2496220	Spooky Bay
 2496400	MiniDrift
 2496860	修仙小屋
@@ -9385,7 +9390,6 @@
 2586870	Soul's Spectrum: Awakening
 2587290	Gamification Box
 2587470	TekSkeleton
-2587510	Lost Cats
 2588110	Playtown
 2588620	与芙兰朵露畅玩游乐园吧
 2588970	Long Lost
@@ -9419,6 +9423,7 @@
 2604370	The Goblinseekers
 2605380	Guardian Untold
 2605590	Bullet Frenzy
+2605780	Three Kingdoms: Battle of Generals
 2605960	Parking Lot Simulator
 2606170	Vivaland: Dream House
 2606600	Easy VTT
@@ -9558,6 +9563,7 @@
 2669490	Chambers: The Outlaw
 2670490	帝国战争：星际
 2672010	REDCALL
+2672060	Other Side Of Mist And Mountain
 2673080	Jurassic Park Classic Games Collection
 2673210	Dark Delivery
 2673540	Neonexus Wars
@@ -9804,7 +9810,7 @@
 2814190	Choo-Choose
 2814230	Halls of Greed
 2814700	Flaky Love
-2814920	Blood Banner
+2814920	Dead Eden
 2815050	我的同居女神竟是小姨子！
 2815120	E-Startup 2 : Business Tycoon Prologue
 2815380	Galactic Adventures
@@ -9893,7 +9899,6 @@
 2853480	Timebound
 2853770	Lunar Loot
 2854590	Cute Puzzle - V-Girl Irene
-2854940	Anthro-Terra
 2856080	Mini Airways: Prologue
 2856650	Delivery Express
 2856770	Simple Things
@@ -9910,6 +9915,7 @@
 2864950	Plunder Defense
 2865500	Systems Fall
 2867370	Family Secrets: Sweet Sister
+2867450	Flank Speed
 2868280	MyAIs
 2868610	Firespike
 2869220	Falls and Jumps 2
@@ -10159,6 +10165,7 @@
 3002910	奴隶商人
 3005080	Tanks of Freedom 2
 3005190	Asylum Of Horror
+3005690	GameLib
 3005860	Orbo's Exodus
 3006020	East Defense
 3006050	魔窟のリリアーネ
@@ -10256,7 +10263,6 @@
 3058830	PARADISE CLEANING - ヴァリアントヴァース -
 3059050	High Impact
 3059710	Project HEX
-3060060	Titanium Nephilim
 3060310	SPACE INVADERS: Deck Commander
 3061460	Strong Fortress
 3061520	GreenGuardiansVR
@@ -10689,6 +10695,7 @@
 3353150	TP2
 3353160	Forma
 3353380	Dead by Skill Check
+3354990	THE NAUGHTY LIST CURSE
 3356400	Forest Tower
 3357030	Fingie Bandits
 3357260	Nexus M4
@@ -11210,6 +11217,7 @@
 3846830	Total War: SHOGUN 2 - Complete Edition
 3849150	The Dark Forest: Survival
 3850320	次元战姬
+3851180	Bang Business
 3853060	拟态残响-HollowEcho
 3853900	Battle of Aces
 3854300	CALYPSO
@@ -11294,7 +11302,6 @@
 3972930	末日战姬ol
 3973520	Contract of Ashes
 3973900	What Was Home
-3975820	AI Digital Human Studio
 3977830	The Cowardly Pig
 3978040	Dreamlab
 3978750	Ghlobot Shift
@@ -11326,6 +11333,7 @@
 4017150	Pure Exsotic - Story Simulator
 4018590	Mutants
 4020750	The Quelling
+4022280	HOT BULLET
 4025370	MyPlaceDiary
 4026260	Tape Over: Night Shift
 4029030	Hollow VR
@@ -11413,6 +11421,7 @@
 4175430	The Red Window
 4176760	鬼ごっこ
 4177050	TallTale Online
+4179450	Passion Bay
 4179610	SteamRandomPicker
 4180580	Project Cats & Gigs
 4182490	tinyrhythm
@@ -11445,6 +11454,7 @@
 4220440	Space Aces
 4222620	Beneath the Empty Sky
 4226400	冰雪传奇
+4226480	NEON HEX
 4227620	Eternal Collector
 4228420	King's Hand
 4230540	SECOND WIND
@@ -11467,6 +11477,7 @@
 4266640	Rest & Reel
 4267660	Call of Girls-Uncensored Edition
 4273260	Master Poker
+4275560	Apu's frenlyquest
 4278390	My Beautiful Winter
 4282380	Detective Necro
 4284950	Flask & Fury
@@ -11483,6 +11494,7 @@
 4295710	双龙传奇
 4300830	Quality Learing Center
 4301690	Cage in my head in my cage in my head in my
+4307870	Lovu Lovu Pizza Pig
 4308170	DVD Screensaver 2
 4309020	Neo Lobby Arcade™
 4314280	Faehnor Online
@@ -11547,6 +11559,7 @@
 4421890	Nancy Drew: The Hidden Staircase
 4422080	AetherRift
 4424030	NextDream
+4424740	Agent of Strange: Arrival
 4435900	Yapori Dimensions 2
 4436100	PacketRunner: Digital Resistance
 4436480	Rabbit Scare
@@ -11698,6 +11711,7 @@
 4757840	战法道传奇
 4767380	隐秘之潮
 4769770	ChronoRewind: The Great Ritual
+4777210	Rushcore
 4779460	Shoot Together
 4779520	Moe Mekuri Beauty and the Beast
 4779800	Unredeemable
@@ -11721,6 +11735,7 @@
 4851270	Deadwood House
 4853380	GoblinGate
 4865580	The Mandate
+4869940	Anomaly : Rebirth
 4873080	Nubo – Your Screen Friend
 4877420	Rec Room: A New Semester
 4882040	My City
@@ -11764,13 +11779,15 @@
 5052990	Don't Get Six
 5053500	Verilight
 5059600	Jumpy Mumpy
+5067900	The Killing Shift
 5081690	Packpunk
 5088140	Phantom Line: Prologue
 5089190	Price War
 5091600	Wild Legacy
+5100130	Football Card Tycoon
 5105990	Hentai Clicker: Mika is streaming
 5109930	Quantum Chess960
-5111110	Night Drive - Anomaly
+5120750	FIVE STAT FRENZY!
 5123540	The Producer
 5125700	Seven Sins Poker
 5129690	Blova
@@ -11784,12 +11801,15 @@
 5168940	Seven Nights of the Black Tide
 5176270	Roadside Odyssey
 5183910	Okubo: The Dragon of Major Cases
+5194220	Brixonia
 5196040	HOLY CAPYBARA
 5233810	OBSIDIAN 7
 5240920	Cardsharp Cats: Magic Card Game
 5248540	GiGA BRAIN TACTICS
 5252130	O2Jam Flower
+5253750	MUSE Agency
 5253760	Instructions for Gary
+5273580	VORIX
 5280780	System Checks
 5314690	Stat Overdrive: Survival
 5321400	A Game About Needle In A Haystack
@@ -11797,6 +11817,7 @@
 5326810	Beat The Cow
 5331560	Dice Beneath
 5333180	Dead Ball Specialist
+5346070	Romantic Roommate
 5351530	Mouthpiece Boxing Manager
 5353070	YOUR GIRLFRIEND IS LIVE 📹‼️
 5359800	Impostor Orchestra
@@ -11806,6 +11827,7 @@
 5371410	Dead Reckoning
 5371940	One Must Fall 2097
 5373490	破铜烂铁
+5385440	Obsession
 5389360	新説魔法少女+
 5393420	Elya
 5405700	SKEFs Night Grill
@@ -11817,4 +11839,6 @@
 5481110	Gold Miner Online: Claw Chaos
 5492210	French Protest Simulator
 5497420	The Dictatories
+5547320	Double-Life With Busty Thief & Busty Knight
 5561860	Relic Ascendant
+5563870	EMP_Forward! Ed's Massage Parlor!
