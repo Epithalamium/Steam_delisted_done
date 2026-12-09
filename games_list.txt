@@ -392,20 +392,20 @@
 35500	Cities XL - Limited Edition
 35510	Cities XL
 35900	Nullbreaker
-36100	Tradewinds Classics
+36100	Tradewinds Classic
 36110	Tradewinds 2
 36120	Tradewinds Legends
-36130	Tradewinds Caravans + Odyssey Pack
+36130	Tradewinds Caravans
 36140	Tradewinds Odyssey
-36150	Westward Collection
+36150	Westward
 36160	Westward 2
 36170	Westward 3
-36180	Cake Mania Collection
+36180	Cake Mania
 36190	Cake Mania 2
 36200	Cake Mania 3
 36210	Monster Mash
 36240	Kuros
-36270	Super Granny Collection
+36270	Granny in Paradise
 36280	Super Granny 3
 36290	Super Granny 4
 36300	Cake Mania Main Street
@@ -987,7 +987,7 @@
 247730	Nether
 247770	Cabela's Big Game Hunter Pro Hunts
 248250	Survive
-248270	Songs2See Game
+248270	Songs2See
 248410	Legends of Aethereus
 248590	Black Annex
 248630	Kingdoms Rise
@@ -7469,6 +7469,7 @@
 1811630	树 Tree
 1811720	Escape the room
 1812260	Wandering Meatbags
+1812640	Path of Life
 1812800	Old Game
 1813150	Jack Move: I.C.E Breaker
 1813210	Help Club
@@ -8921,7 +8922,7 @@
 2377960	Clash of Panzer
 2378040	FiFI's Fortunes: Reclamation
 2378530	Trust Your Ears
-2378870	LEKANO WORLD
+2378870	CLOSED BETA TEST LWO
 2379010	Solar Raiders
 2379530	Saikyo Robots: Prologue
 2380470	Ember Throne Online
@@ -9770,6 +9771,7 @@
 2791240	海岛奇妙物语
 2791750	Construction Simulator - Gold Edition
 2792130	StarKeeper
+2793210	Bestiary Survivors
 2793360	RPG Survivors
 2793400	Magical Angel Fairy Flower_Standard
 2793990	Grand Emprise: Dyson Sphere Era
@@ -10163,6 +10165,7 @@
 3001070	逐鹿问鼎：君王成长计划/Strive for power:King Growth Program
 3002540	The Last Maestro
 3002910	奴隶商人
+3004530	Scarlett Steele: Viral Temptation
 3005080	Tanks of Freedom 2
 3005190	Asylum Of Horror
 3005690	GameLib
@@ -11331,6 +11334,7 @@
 4015110	Jinagan
 4015400	2Hours
 4017150	Pure Exsotic - Story Simulator
+4017350	Low Noon: The Gunless Goon
 4018590	Mutants
 4020750	The Quelling
 4022280	HOT BULLET
@@ -11827,6 +11831,7 @@
 5371410	Dead Reckoning
 5371940	One Must Fall 2097
 5373490	破铜烂铁
+5381380	Chad Billionaire
 5385440	Obsession
 5389360	新説魔法少女+
 5393420	Elya
